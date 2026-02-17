@@ -1,0 +1,140 @@
+{
+  "semantic_profile": {
+    "identity": "The Digital Loom",
+    "core_concept": "Tactile Minimalism",
+    "principles": [
+      "Texture First: The UI should feel like a gallery wall—neutral, matte, and receding to let the carpets breathe.",
+      "Tactile Precision: Interactions (hover, click) should feel 'weighted' and physical, not digital and weightless.",
+      "Visual Silence: Remove 80% of decorative borders. Use negative space to define separation.",
+      "Asymmetric Rhythm: Break the grid. Carpets are organic; the layout should mirror that flow."
+    ],
+    "personality": {
+      "tone": "Curator, Calm, Sophisticated, Essential",
+      "vibe": "A quiet museum gallery with perfect lighting."
+    }
+  },
+  "typography": {
+    "primary_font": "Playfair Display",
+    "secondary_font": "Geist Sans",
+    "fallback_font": "Inter",
+    "scaling": {
+      "h1": "text-5xl md:text-6xl font-serif tracking-tight leading-[1.1]",
+      "h2": "text-3xl md:text-4xl font-serif tracking-tight leading-tight",
+      "h3": "text-2xl font-serif font-medium",
+      "body": "text-base md:text-lg font-sans text-muted-foreground leading-relaxed",
+      "caption": "text-xs font-sans uppercase tracking-widest text-muted-foreground/70",
+      "label": "text-sm font-sans font-medium tracking-wide"
+    }
+  },
+  "colors": {
+    "palette": {
+      "theme": "Organic & Earthy",
+      "background": {
+        "primary": "#FDFCF8",
+        "secondary": "#F5F5F0",
+        "tertiary": "#EBEBE6"
+      },
+      "foreground": {
+        "primary": "#1A1915",
+        "secondary": "#575652",
+        "muted": "#8F8E8A"
+      },
+      "accent": {
+        "primary": "#D4A373",
+        "secondary": "#A98467",
+        "hover": "#E6B88A"
+      },
+      "border": {
+        "subtle": "rgba(0,0,0,0.06)",
+        "default": "rgba(0,0,0,0.12)",
+        "active": "#1A1915"
+      },
+      "semantic": {
+        "success": "#4A6C4C",
+        "error": "#B84A4A",
+        "warning": "#D4A045"
+      }
+    },
+    "gradients": {
+      "overlay": "linear-gradient(to top, rgba(0,0,0,0.4) 0%, transparent 100%)",
+      "shimmer": "linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent)"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "sm": "rounded-sm",
+      "md": "rounded-md",
+      "lg": "rounded-xl",
+      "full": "rounded-full"
+    },
+    "shadows": {
+      "soft": "0 4px 24px -2px rgba(0, 0, 0, 0.04)",
+      "medium": "0 12px 32px -4px rgba(0, 0, 0, 0.08)",
+      "hover": "0 20px 48px -8px rgba(0, 0, 0, 0.12)",
+      "inner": "inset 0 2px 4px 0 rgba(0, 0, 0, 0.05)"
+    },
+    "textures": {
+      "noise": "url('data:image/svg+xml,...') opacity-50 mix-blend-overlay",
+      "grain": "Use a subtle SVG noise overlay on the main background to give it paper-like texture."
+    }
+  },
+  "layout_strategies": {
+    "containers": {
+      "main": "max-w-7xl mx-auto px-6 md:px-12",
+      "narrow": "max-w-3xl mx-auto px-6"
+    },
+    "grids": {
+      "bento_featured": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "product_gallery": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12"
+    },
+    "spacing": {
+      "section_gap": "py-24 md:py-32",
+      "element_gap": "gap-6 md:gap-8"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-foreground text-background hover:bg-foreground/90 h-12 px-8 rounded-full font-medium transition-transform active:scale-95 shadow-soft",
+      "secondary": "bg-transparent border border-border hover:border-foreground text-foreground h-12 px-8 rounded-full font-medium transition-colors",
+      "ghost": "hover:bg-secondary text-foreground/80 hover:text-foreground h-10 px-4 rounded-md transition-colors"
+    },
+    "inputs": {
+      "search": "h-14 bg-background border-none shadow-soft rounded-full px-6 text-lg placeholder:text-muted-foreground/50 focus-visible:ring-1 focus-visible:ring-foreground/20",
+      "upload_area": "border-2 border-dashed border-border hover:border-foreground/50 rounded-2xl bg-secondary/30 transition-colors cursor-pointer flex flex-col items-center justify-center p-12"
+    },
+    "cards": {
+      "product": "group relative flex flex-col gap-4 bg-transparent transition-all duration-300",
+      "image_wrapper": "relative aspect-[4/5] overflow-hidden rounded-lg bg-secondary"
+    }
+  },
+  "functionality_patterns": {
+    "visual_search": {
+      "trigger": "Camera icon inside the main search bar",
+      "interaction": "Click opens a clean modal or expands the search bar to show a dropzone. Drag & drop support mandatory.",
+      "loading_state": "Shimmer effect over a grid skeleton. Do not use spinners."
+    },
+    "admin_dashboard": {
+      "layout": "Sidebar navigation (collapsed on mobile). Main content area with high-density table view for catalog management.",
+      "upload_flow": "Multi-step modal or dedicated page: 1. Image Upload (Preview) -> 2. Details (Name, Price) -> 3. Categorization."
+    }
+  },
+  "assets": {
+    "icons": "Lucide React (stroke-width=1.5)",
+    "image_urls": {
+      "hero_living_room": "https://images.unsplash.com/photo-1556593825-c11de986cb0b?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "living_room_furniture": "https://images.unsplash.com/photo-1639059790587-95625e6b764c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "persian_rug_red": "https://images.unsplash.com/photo-1768411471087-11ddf35141de?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "persian_rug_detail": "https://images.unsplash.com/photo-1759509369852-9f6f6d7d0dee?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "persian_rug_dark": "https://images.unsplash.com/photo-1761988177300-d5c0c8a5c309?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "universal_guidelines": [
+    "Do NOT use default shadcn card styles. Make them flat and transparent for the product grid.",
+    "Ensure 'Inter' is NOT used for headings. Use the Serif font specified.",
+    "Add 'data-testid' to every interactive element (buttons, inputs, cards).",
+    "Use 'sonner' for all toast notifications.",
+    "Mobile First: Ensure the grid collapses to 1 column on mobile and the search bar remains accessible.",
+    "For the visual search results, display a 'Similarity Score' (e.g., '98% Match') as a subtle badge on the card."
+  ],
+  "instructions_to_main_agent": "Begin by setting up the font family and global CSS variables in index.css to match the 'Organic & Earthy' palette. Create a 'Layout' component that handles the navigation and footer. Then build the 'SearchHero' component with the integrated visual search. Use the provided image URLs for the initial mock data."
+}
