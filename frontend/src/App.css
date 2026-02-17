@@ -1,34 +1,65 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Shadow utilities matching design guidelines */
+.shadow-soft {
+  box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.04);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.shadow-medium {
+  box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.08);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.shadow-hover {
+  box-shadow: 0 20px 48px -8px rgba(0, 0, 0, 0.12);
 }
 
-.App-link {
-    color: #61dafb;
+.shadow-inner-custom {
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Gradient overlay for images */
+.gradient-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4) 0%, transparent 100%);
+}
+
+/* Shimmer effect for loading */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.shimmer {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  background-size: 1000px 100%;
+}
+
+/* Hover scale effect */
+.hover-scale {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+}
+
+/* Image aspect ratio container */
+.aspect-carpet {
+  aspect-ratio: 4 / 5;
+}
+
+/* Border with custom opacity */
+.border-custom {
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.border-custom-active {
+  border: 1px solid rgba(0, 0, 0, 0.12);
 }
